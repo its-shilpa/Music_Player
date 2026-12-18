@@ -9,7 +9,7 @@ A modern music streaming web app built with React, featuring an AI-powered mood 
 
 ## ✨ Features
 
-- **🎧 Gemini AI Mood DJ** — Describe a mood, vibe, or activity ("sunset drive with friends, uplifting beats") and get a custom-curated playlist with an AI-written title, DJ intro, and vibe tags.
+- **🎧 Gemini AI Mood DJ** — Describe a mood, vibe, or activity ("sunset drive with friends, uplifting beats etc") and get a custom-curated playlist with an AI-written title, DJ intro, and vibe tags.
 - **⚡ Quick Vibes & Ambient Atmosphere** — One-tap mood presets (Rainy & Calm, Late Night Chill, Workout Energy, Heartbreak & Soul, Party Dance, and more) that also shift the app's ambient UI theme to match.
 - **🔍 Smart Search** — Search songs, artists, and genres, with voice search support.
 - **🎼 Song Discovery** — Browse by genre, explore featured music, and check out popular artists.
