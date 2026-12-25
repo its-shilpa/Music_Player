@@ -13,7 +13,7 @@ A modern music streaming web app built with React, featuring an AI-powered mood 
 - **⚡ Quick Vibes & Ambient Atmosphere** — One-tap mood presets (Rainy & Calm, Late Night Chill, Workout Energy, Heartbreak & Soul, Party Dance, and more) that also shift the app's ambient UI theme to match.
 - **🔍 Smart Search** — Search songs, artists, and genres, with voice search support.
 - **🎼 Song Discovery** — Browse by genre, explore featured music, and check out popular artists.
-- **🕓 Recently Played** — Quickly jump back into what you were listening to.
+- **🕓 Recently Played** — Quickly jump back into what you were listening to properly.
 - **❤️ Favorites** — Save songs you love for quick access.
 - **📃 Queue Management** — View and manage your play queue.
 - **🌗 Light/Dark Mode** — Toggle between themes for comfortable listening at any time of day.
